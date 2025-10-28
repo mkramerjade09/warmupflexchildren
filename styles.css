@@ -1,0 +1,21 @@
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-content {
+    display: flex;
+}
+
+.aside {
+    background-color: tomato;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 200px;
+}
+
+.main {
+    background-color: rosybrown;
+    flex-grow: 1 0;
+}
